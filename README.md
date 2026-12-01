@@ -1,4 +1,4 @@
-<img src="logo.svg" width="96" alt="Logo Catatan Keuangan Daffa">
+<img src="logo.png" width="120" alt="Logo Catatan Keuangan Daffa">
 
 # Catatan Keuangan Daffa
 
