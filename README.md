@@ -16,3 +16,6 @@ Aplikasi pencatatan keuangan pribadi dalam satu file (`index.html`).
 Repo ini hanya berisi kode, tanpa data keuangan.
 - Saat dibuka sebagai artifact di claude.ai, data tersimpan di akun Claude pemiliknya dan sinkron antar perangkat.
 - Saat file dibuka langsung di browser, data tersimpan di browser itu saja. Gunakan **Atur data → Cadangan data** untuk menyalin dan memulihkan data.
+
+## Versi tanpa akun Claude
+`catatan.html` bisa dibuka langsung lewat GitHub Pages, tanpa login. Data tersimpan di browser HP masing-masing, jadi rutin salin cadangan dari **Atur data → Cadangan data**. Bisa dipasang ke layar utama HP dengan ikon logo.
