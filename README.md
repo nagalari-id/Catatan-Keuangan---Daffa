@@ -1,3 +1,5 @@
+<img src="logo.svg" width="96" alt="Logo Catatan Keuangan Daffa">
+
 # Catatan Keuangan Daffa
 
 Aplikasi pencatatan keuangan pribadi dalam satu file (`index.html`).
